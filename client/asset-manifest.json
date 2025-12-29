@@ -1,0 +1,40 @@
+{
+  "files": {
+    "main.css": "/static/css/main.08b0b0fd.css",
+    "main.js": "/static/js/main.357d7c48.js",
+    "static/js/483.cbcfdea5.chunk.js": "/static/js/483.cbcfdea5.chunk.js",
+    "static/media/services_background.png": "/static/media/services_background.f1b9c3ac045c4f070d99.png",
+    "static/media/registerProfessional.png": "/static/media/registerProfessional.bd6219321c083f2b2c2d.png",
+    "static/media/carousel_1.png": "/static/media/carousel_1.1e06b51e54ad2c5cc4c7.png",
+    "static/media/professionalRegister_background.png": "/static/media/professionalRegister_background.d8310adfe1db48167f38.png",
+    "static/media/maid.png": "/static/media/maid.5f5796f5f53e087cdf59.png",
+    "static/media/register_background.png": "/static/media/register_background.55609f372c570a899c07.png",
+    "static/media/services_bottom.png": "/static/media/services_bottom.f8d2820b329c2b72c287.png",
+    "static/media/carousel_3.png": "/static/media/carousel_3.dac05fbcf3f7ceffa4c7.png",
+    "static/media/carousel_4.png": "/static/media/carousel_4.94267c845a21defded29.png",
+    "static/media/carousel_2.png": "/static/media/carousel_2.bd77e9ab2cc76c244df8.png",
+    "static/media/service_5.png": "/static/media/service_5.8331c9f589396dc95658.png",
+    "static/media/service_1.png": "/static/media/service_1.b15eeda53c063a26eaf5.png",
+    "static/media/service_4.png": "/static/media/service_4.522a5fe90886a0c6489f.png",
+    "static/media/joinourteam.png": "/static/media/joinourteam.9f5f965636dce3470493.png",
+    "static/media/service_3.png": "/static/media/service_3.61b7640ae8d575af5604.png",
+    "static/media/service_6.png": "/static/media/service_6.428558e459020df6292f.png",
+    "static/media/service_2.png": "/static/media/service_2.206a28e6198373510bd4.png",
+    "static/media/whyRegister.png": "/static/media/whyRegister.e911ba158cfe1ff7b820.png",
+    "static/media/oneclick_2.png": "/static/media/oneclick_2.f9582747d672d5bba811.png",
+    "static/media/oneclick_4.png": "/static/media/oneclick_4.09859799067cd2e1d8a4.png",
+    "static/media/map_start_end.png": "/static/media/map_start_end.02dc6742b3615bf83e59.png",
+    "static/media/oneclick_3.png": "/static/media/oneclick_3.e4140fd7f469f850bb25.png",
+    "static/media/oneclick_1.png": "/static/media/oneclick_1.40afb621aeb5cd7d8aa9.png",
+    "static/media/work_done.jpeg": "/static/media/work_done.07e54bedda94cd8634f2.jpeg",
+    "static/media/back.png": "/static/media/back.8185190f69085ac26643.png",
+    "index.html": "/index.html",
+    "main.08b0b0fd.css.map": "/static/css/main.08b0b0fd.css.map",
+    "main.357d7c48.js.map": "/static/js/main.357d7c48.js.map",
+    "483.cbcfdea5.chunk.js.map": "/static/js/483.cbcfdea5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.08b0b0fd.css",
+    "static/js/main.357d7c48.js"
+  ]
+}

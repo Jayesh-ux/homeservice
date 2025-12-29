@@ -1,0 +1,20 @@
+services:
+  server:
+    image: node:18
+    working_dir: /app
+    volumes:
+      - C:/Users/hsing/homeservice/server:/app
+    ports:
+      - "5000:5000"
+    command: sh -c "ls -la && npm install && npm start"
+    stdin_open: true
+    tty: true
+
+  client:
+    image: nginx:alpine
+    volumes:
+      - C:/Users/hsing/homeservice/client:/usr/share/nginx/html:ro
+    ports:
+      - "3000:80"
+    depends_on:
+      - server
